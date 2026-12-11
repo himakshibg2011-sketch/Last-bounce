@@ -20,11 +20,11 @@ The goal is to survive, earn points, and beat your highest score or maybe compet
 
 To make the game more interesting a survival themed there are events such as:
 
-- **Speed Boost:** Increases the ball's speed.
-- **Clone Event:** Creates additional balls. Dont let the real ball fall you will lose a life.
-- **Shrink Event:** Makes the paddle smaller.
-- **Blackout:** Temporarily darkens the game. Has a fade in animation.
-- **Extra Life:** Gives you a chance to gain an additional life. If you have all 3 lives you wont get 4 lives.
+- **Speed Boost:-** Increases the ball's speed.
+- **Clone Event:-** Creates additional balls. Dont let the real ball fall you will lose a life.
+- **Shrink Event:-** Makes the paddle smaller.
+- **Blackout:-** Temporarily darkens the game. Has a fade in animation.
+- **Extra Life:-** Gives you a chance to gain an additional life. If you have all 3 lives you wont get 4 lives.
 
 Some events may be announced before they happen, so you can get prepared for what's coming.
 
