@@ -24,6 +24,10 @@ const eventIcon = document.getElementById("event-icon");
 
 const eventAnnouncement = document.getElementById("event-announcement");
 
+const highScoreText = document.getElementById("high-score");
+let highScore = Number(localStorage.getItem("lastBounceHighScore")) ||0;
+highScoreText.textContent = highScore;
+
 // GAME VARIABLES
 
 let score = 0;
@@ -688,6 +692,19 @@ function drawPaddle() {
 
 function endGame() {
     gameRunning = false;
+
+    const newRecordText = document.getElementById("new-record");
+
+    if (score >highScore) {
+        highScore = score;
+        localStorage.setItem("lastBounceHighScore", highScore);
+        highScoreText.textContent = highScore;
+
+        newRecordText.style.display = "block";
+    } else {
+        newRecordText.style.display = "none";
+    }
+
     finalScore.textContent = score;
     finalTime.textContent = timeText.textContent;
 
@@ -702,6 +719,8 @@ function endGame() {
     const randomMessage = Math.floor(Math.random() * deathMessages.length);
     document.getElementById("death-message").textContent =
     deathMessages[randomMessage];
+
+    document.getElementById("death-message").style.display = "block";
     
     gameOverScreen.style.display = "block";
 }
