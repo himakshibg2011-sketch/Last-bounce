@@ -62,28 +62,7 @@ The game ends when you run out of lives.
 
 The Game Over screen shows your final score, time survived, and a message to demotivate you (or to motivate if reverse phycology works on you). If you manage to beat your previous high score, you'll also get a "New record" announcement.
 
-You can then choose to play again.
-
-## Built With
-
-- HTML5
-- CSS3
-- JavaScript
-- HTML Canvas
-- Local Storage
-- Google Fonts
-
-## How to Run
-
-1. Clone or download the repository.
-2. Open the project folder in Visual Studio Code.
-3. Run the project using a local development server, such as Live Server.
-4. Open the game in your browser.
-5. Click Play and see how long you can last!
-
-## The Goal
-
-Keep the ball bouncing, deal with whatever the game throws at you, and try to beat your personal best :3 .
+You can then choose to play again :3 .
 
 ## AI usage
 
