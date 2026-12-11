@@ -22,6 +22,8 @@ const pauseOverlay = document.getElementById("pause-overlay");
 const eventCircle = document.getElementById("event-circle");
 const eventIcon = document.getElementById("event-icon");
 
+const eventAnnouncement = document.getElementById("event-announcement");
+
 // GAME VARIABLES
 
 let score = 0;
@@ -101,6 +103,10 @@ let currentEvent = null;
 let eventEndTime = 0;
 let eventDuration = 0;
 let blackoutActive = false;
+let pendingEvent = null;
+let announcementActive = false;
+let announcementEndTime = 0;
+let announcementCountdown = 0;
 
 //Random Event Timer
 
@@ -335,29 +341,56 @@ function checkEvents() {
         return;
     }
 
+    if (announcementActive) {
+        if (Date.now() >= announcementEndTime) {
+            announcementActive = false;
+            eventAnnouncement.style.display = "none";
+            currentEvent = pendingEvent.action;
+            pendingEvent = null;
+            eventActive = true;
+            currentEvent();
+        }
+        return;
+    }
+    
     if (Date.now() >= nextEventTime) {
         startRandomEvent();
     }
-    }
+}
 
 // Start random event
 
 function startRandomEvent() {
-    eventActive = true;
-
-    const events =[
-        speedEvent,
-        cloneEvent,
-        shrinkEvent,
-        blackoutEvent,
-        extraLifeEvent
+    const events = [
+        {action:speedEvent, name:"Speed Boost"},
+        {action:cloneEvent, name:"Clone Event"},
+        {action:shrinkEvent, name:"Shrink Event"},
+        {action:blackoutEvent, name:"Blackout Event"},
+        {action:extraLifeEvent, name:"Extra Life Event"}
     ];
 
-    const randomIndex = 
-    Math.floor(Math.random() * events.length);
+    const randomIndex = Math.floor(Math.random() *events.length);
+    pendingEvent = events[randomIndex];
 
-    currentEvent = events[randomIndex];
-    currentEvent();
+    const teasers = [
+        "Something is coming hmmm",
+        "Guess whats next MUEHEHEHEHE",
+        "Ready for a surprise???!!!",
+        "Brace yourself AAHAHAHAHHA",
+        "Things are abt to change...."
+    ];
+
+    if (Math.random()< 0.5) {
+        eventAnnouncement.textContent = 
+        teasers[Math.floor(Math.random() * teasers.length)];
+    } else{
+        eventAnnouncement.textContent = 
+        pendingEvent.name + "Incoming?!!";
+    }
+
+    announcementActive = true;
+    announcementEndTime = Date.now() + 2000;
+    eventAnnouncement.style.display = "block";
 }
 
 //Event1-Speed
@@ -771,6 +804,7 @@ pauseBtn.addEventListener("click", function () {
     gameRunning = false;
     pauseScreen.style.display = "block";
     pauseOverlay.style.display = "block";
+    document.querySelector(".game-container").classList.add("paused");
 });
 
 resumeBtn.addEventListener("click", function () {
@@ -780,4 +814,6 @@ resumeBtn.addEventListener("click", function () {
     pauseOverlay.style.display = "none";
     gameRunning =true;
     gameLoop();
+
+    document.querySelector(".game-container").classList.remove("paused");
 });

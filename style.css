@@ -29,6 +29,15 @@ body {
     z-index:-1;
 }
 
+.game-container.paused::before {
+    filter:blur(5px);
+    transform: scale(1.02);
+}
+
+.game-container.paused #gameCanvas {
+    filter:blur(3px);
+}
+
 .top-bar {
     position: absolute;
 
@@ -539,4 +548,24 @@ body {
     -webkit-backdrop-filter:blur(25px);
     z-index:99;
     display:none;
+}
+
+#event-announcement {
+    position:absolute;
+    top:85px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:10px 22px;
+    background: rgba(5, 12, 30, 0.85);
+    border:1px solid rgba(67, 232, 255, 0.7);
+    border-radius: 8px;
+    color: #43e8ff;
+    font-size:16px;
+    font-weight:bold;
+    letter-spacing:1.5px;
+    text-align:center;
+    z-index:10;
+    display:none;
+    white-space:nowrap;
+    box-shadow: 0 0 15px rgba(67, 232, 255, 0.2);
 }
