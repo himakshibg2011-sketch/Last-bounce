@@ -7,6 +7,7 @@
 body {
    margin: 0;
    overflow: hidden;
+   font-family: 'Outfit', sans-serif;
 }
 
 .game-container {
@@ -210,22 +211,16 @@ body {
 
 #home-screen .game-title {
     color:white ! important;
-    font-family:Arial,sans-serif;
+    font-family:'Oxanium', sans-serif;
     font-size: 48px;
     font-weight:900;
     letter-spacing:4px;
     margin:0;
-    text-shadow:
-    0 0 5px #ffffff,
-    0 0 10px #00e5ff,
-    0 0 20px #00e5ff,
-    0 0 35px #008cff,
-    0 0 55px #008cff;
 }
 
 .home-subtitle {
-    color: #bdefff;
-    font-family: Arial,sans-serif;
+    color: #ffffff;
+    font-family: 'Oxanium', sans-serif;
     font-size: 13px;
     font-weight: bold;
     letter-spacing:4px;
@@ -260,7 +255,7 @@ body {
 }
 
 .menu-btn:hover {
-    color: #39dfff;
+    color: #ffffff;
     transform: translateX(6px);
 }
 
@@ -276,29 +271,6 @@ body {
     display:flex;
     align-items:center;
     gap:20px;
-}
-
-.ball-logo {
-    width:64px;
-    height: 64px;
-    border: 2px solid #43eBff;
-    border-radius: 50%;
-    position:relative;
-    box-shadow: 0 0 12px #00cfff,
-                inset 0 0 12px #00cfff;
-    display:flex;
-    justify-content: center;
-    align-items:center;
-}
-
-.ball-logo span{
-    width:25px;
-    height:25px;
-    background:white;
-    border-radius: 50%;
-    background:white;
-    box-shadow: 0 0 10px white,
-                0 0 24px #00d9ff;
 }
 
 #playBtn {
@@ -317,12 +289,11 @@ body {
     height:340px;
     padding:30px;
     box-sizing:border-box;
-    background: rgba(5, 12, 30, 0.92);
-    border:1px solid rgba(67, 232, 255, 0.7);
-    border-radius: 18px;
-    box-shadow:0 0 25px rgba(0,217, 255, 0.15);
+    background: rgb(36, 35, 35);
+    border:1px solid rgb(0, 0, 0);
+    border-radius: 5px;
     color:white;
-    font-family:Arial, sans-serif;
+    font-family:'Oxanium', sans-serif;
     transform: translate(120%, -50%);
     opacity:0;
     transition: transform 0.45s ease, opacity 0.35s ease;
@@ -362,13 +333,12 @@ body {
 }
 
 #settings-panel h2 {
-  color: #00eaff;
+  color: #ffffff;
   letter-spacing:4px;
   margin-top:15px;
   text-align: center;
   font-size:27px;
   padding-bottom:15px;
-  border-bottom:1px solid rgba(0, 234,255,0.25);
   margin-bottom:25px;
 }
 
@@ -386,8 +356,8 @@ body {
     width:50px;
     height:25px;
     border:none;
-    border-radius: 50px;
-    background: #123c48;
+    border-radius: 40px;
+    background: #696f9af0;
     padding:3px;
     display:flex;
     align-items:center;
@@ -407,7 +377,7 @@ body {
 }
 
 .toggle-switch.off {
-    background: #343b49;
+    background: #344941;
 }
 
 .toggle-switch.off .toggle-circle {
@@ -422,12 +392,11 @@ body {
     height:320px;
     padding:30px;
     box-sizing:border-box;
-    background:rgba(5,12, 30,0.92);
-    border:1px solid rgba(67, 232, 255, 0.7);
-    border-radius:18px;
-    box-shadow:0 0 25px rgba(0,217, 255, 0.17);
+    background:rgb(35, 35, 36);
+    border:1px solid rgb(0, 0, 0);
+    border-radius:5px;
     color:white;
-    font-family:Arial,sans-serif;
+    font-family:'Oxanium', sans-serif;
     transform:translate(120%,-50%);
     opacity:0;
     transition: transform 0.45s ease, opacity 0.35s ease;
@@ -451,13 +420,12 @@ body {
 }
 
 #howtoplay-panel h2 {
-    color: #00eaff;
+    color: #ffffff;
     letter-spacing:4px;
     margin-top: 15px;
     text-align:center;
     font-size:27px;
     padding-bottom:15px;
-    border-bottom:1px solid rgba(0,234,255,0.25);
     margin-bottom:25px;
 }
 
@@ -469,31 +437,25 @@ body {
 
 #pauseBtn {
     width:38px;
-    height:38px;
+    height:60px;
     background:transparent;
-    border:1px solid #43eBff;
-    border-radius: 8px;
+    border:none;
+    border-radius: 5px;
     display:flex;
     justify-content: center;
     align-items:center;
-    gap:5px;
     cursor:pointer;
-    transition:0.2s ease;
-    flex-shrink:0;
-    position:relaative;
-    z-index: 6;
 }
 
 #pauseBtn span {
     width: 4px;
     height: 16px;
-    background: #43eBff;
-    border-radius:2px;
+    background:white;
+    border-radius:1px;
 }
 
 #pauseBtn:hover {
-    background: rgba(67,232 , 255, 0.2);
-    box-shadow: 0 0 12px rgba(67, 232, 255, 0.5);
+    background: transparent;
 }
 
 #pause-screen {
@@ -503,9 +465,9 @@ body {
     transform: translate(-50%, -50%);
     width:320px;
     padding:30px;
-    background:rgba(5, 12, 30, 0.95);
-    border: 1px solid #43eBff;
-    border-radius:15px;
+    background:rgb(0, 0, 0);
+    border: 1px solid #ffffff;
+    border-radius:3px;
     text-align:center;
     color:white;
     z-index:100;
@@ -513,7 +475,7 @@ body {
 }
 
 #pause-screen h1 {
-    color: #43eBff;
+    color: white;
     margin-bottom: 25px;
 }
 
@@ -528,8 +490,8 @@ body {
     padding: 12px;
     width:100%;
     background:transparent;
-    border: 1px solid #43eBff;
-    border-radius:8px;
+    border: 1px solid #ffffff;
+    border-radius:5px;
     color:white;
     font-size:16px;
     letter-spacing:2px;
@@ -555,11 +517,10 @@ body {
     top:85px;
     left:50%;
     transform:translateX(-50%);
-    padding:10px 22px;
-    background: rgba(5, 12, 30, 0.85);
-    border:1px solid rgba(67, 232, 255, 0.7);
+    background: transparent;
     border-radius: 8px;
-    color: #43e8ff;
+    color: white;
+    font-family: 'Exo 2', sans-serif;
     font-size:16px;
     font-weight:bold;
     letter-spacing:1.5px;
@@ -567,5 +528,32 @@ body {
     z-index:10;
     display:none;
     white-space:nowrap;
-    box-shadow: 0 0 15px rgba(67, 232, 255, 0.2);
+}
+
+.game-title {
+    font-family: 'Oxanium' , sans-serif;
+    font-weight :800;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+}
+
+.menu-btn {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 800;
+}
+
+#event-announcement {
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#death-message {
+    font-family: 'Exo 2', sans-serif;
+    font-size:18px;
+    font-weight:660;
+    color:white;
+    margin:12 px 0;
 }

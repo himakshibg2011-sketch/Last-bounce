@@ -690,6 +690,18 @@ function endGame() {
     gameRunning = false;
     finalScore.textContent = score;
     finalTime.textContent = timeText.textContent;
+
+    const deathMessages = [
+        "Skill issue.",
+        "Well that was kinda embarrassing.",
+        "You had ONE job.",
+        "Even the ball is disappointed.",
+        "Bruh, that's how you play?"
+    ];
+
+    const randomMessage = Math.floor(Math.random() * deathMessages.length);
+    document.getElementById("death-message").textContent =
+    deathMessages[randomMessage];
     
     gameOverScreen.style.display = "block";
 }
